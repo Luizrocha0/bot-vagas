@@ -3527,5 +3527,16 @@
     "score": 90,
     "modalidade": "REMOTO",
     "timestamp": "2026-11-29 02:52:02"
+  },
+  {
+    "vaga_id": "4491924120",
+    "fonte": "LinkedIn",
+    "titulo": "Estágio em Produtos",
+    "empresa": "Queiroz Cavalcanti Advocacia",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-produtos-at-queiroz-cavalcanti-advocacia-4491924120",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-11-29 20:00:50"
   }
 ]
