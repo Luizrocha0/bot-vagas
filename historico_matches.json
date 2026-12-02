@@ -3549,5 +3549,27 @@
     "score": 70,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-01 01:18:21"
+  },
+  {
+    "vaga_id": "4497017392",
+    "fonte": "LinkedIn",
+    "titulo": "Full Stack Developer - React + Node - Remote Work | REF#311415",
+    "empresa": "BairesDev",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/full-stack-developer-react-%2B-node-remote-work-ref%23311415-at-bairesdev-4497017392",
+    "score": 95,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-02 10:34:36"
+  },
+  {
+    "vaga_id": "4496550709",
+    "fonte": "LinkedIn",
+    "titulo": "ANALISTA P&D JUNIOR",
+    "empresa": "MV",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/analista-p-d-junior-at-mv-4496550709",
+    "score": 90,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-02 10:34:36"
   }
 ]
