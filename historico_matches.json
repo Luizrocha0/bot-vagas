@@ -3582,5 +3582,16 @@
     "score": 85,
     "modalidade": "REMOTO",
     "timestamp": "2026-12-04 09:07:44"
+  },
+  {
+    "vaga_id": "indeed (agregador tech)_6793245042",
+    "fonte": "Indeed (Agregador Tech)",
+    "titulo": "Full Cycle Developer (Júnior)",
+    "empresa": "Coodesh",
+    "localizacao": "Recife, PE",
+    "url": "https://github.com/frontendbr/vagas/issues/8580",
+    "score": 90,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-04 20:25:50"
   }
 ]
