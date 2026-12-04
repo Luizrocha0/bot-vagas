@@ -3571,5 +3571,16 @@
     "score": 90,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-02 10:34:36"
+  },
+  {
+    "vaga_id": "4498180468",
+    "fonte": "LinkedIn",
+    "titulo": "Junior Software Engineer (Brazil)",
+    "empresa": "Sezzle",
+    "localizacao": "Brasília, DF",
+    "url": "https://br.linkedin.com/jobs/view/junior-software-engineer-brazil-at-sezzle-4498180468",
+    "score": 85,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-04 09:07:44"
   }
 ]
