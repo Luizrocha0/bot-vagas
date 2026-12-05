@@ -3593,5 +3593,16 @@
     "score": 90,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-04 20:25:50"
+  },
+  {
+    "vaga_id": "4494161424",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor React",
+    "empresa": "Jobbol",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-react-at-jobbol-4494161424",
+    "score": 85,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-05 03:23:21"
   }
 ]
