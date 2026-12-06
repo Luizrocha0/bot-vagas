@@ -3604,5 +3604,38 @@
     "score": 85,
     "modalidade": "REMOTO",
     "timestamp": "2026-12-05 03:23:21"
+  },
+  {
+    "vaga_id": "4495562690",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiário de Dados - Recife/PE",
+    "empresa": "Aquila Consultoria em Gestão",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-de-dados-recife-pe-at-aquila-consultoria-em-gest%C3%A3o-4495562690",
+    "score": 90,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-06 19:57:44"
+  },
+  {
+    "vaga_id": "4498900925",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiário",
+    "empresa": "MobiBrasil",
+    "localizacao": "São Lourenço da Mata, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-at-mobibrasil-4498900925",
+    "score": 40,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-06 19:57:45"
+  },
+  {
+    "vaga_id": "4495722135",
+    "fonte": "LinkedIn",
+    "titulo": "Jovem Aprendiz TI (Recife/PE)",
+    "empresa": "Avantia - Tecnologia e Segurança",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/jovem-aprendiz-ti-recife-pe-at-avantia-tecnologia-e-seguran%C3%A7a-4495722135",
+    "score": 40,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-06 19:57:45"
   }
 ]
