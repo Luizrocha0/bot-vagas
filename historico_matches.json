@@ -3648,5 +3648,49 @@
     "score": 40,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-08 01:27:31"
+  },
+  {
+    "vaga_id": "indeed (agregador tech)_6903459428",
+    "fonte": "Indeed (Agregador Tech)",
+    "titulo": "Estágio em Engenharia de IA · Python",
+    "empresa": "hsnlabs",
+    "localizacao": "Remoto",
+    "url": "https://github.com/backend-br/vagas/issues/12508",
+    "score": 90,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-10 02:33:15"
+  },
+  {
+    "vaga_id": "4498472619",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor React Junior - Trabalho Remoto",
+    "empresa": "BairesDev",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-react-junior-trabalho-remoto-at-bairesdev-4498472619",
+    "score": 90,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-10 02:33:16"
+  },
+  {
+    "vaga_id": "4499361051",
+    "fonte": "LinkedIn",
+    "titulo": "Frontend Engineer - Remote Work",
+    "empresa": "BairesDev",
+    "localizacao": "Minas Gerais, Brasil",
+    "url": "https://br.linkedin.com/jobs/view/frontend-engineer-remote-work-at-bairesdev-4499361051",
+    "score": 90,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-10 02:33:16"
+  },
+  {
+    "vaga_id": "4498899560",
+    "fonte": "LinkedIn",
+    "titulo": "Analista de Suporte de Sistemas Júnior (N1)",
+    "empresa": "Graef Trading",
+    "localizacao": "Cabo de Santo Agostinho, PE",
+    "url": "https://br.linkedin.com/jobs/view/analista-de-suporte-de-sistemas-j%C3%BAnior-n1-at-graef-trading-4498899560",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-10 02:33:17"
   }
 ]
