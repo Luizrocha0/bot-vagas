@@ -3692,5 +3692,49 @@
     "score": 85,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-10 02:33:17"
+  },
+  {
+    "vaga_id": "4500847935",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor(a)  Front-End Júnior/Pleno",
+    "empresa": "SOUTH SYSTEM",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-front-end-j%C3%BAnior-pleno-at-south-system-4500847935",
+    "score": 90,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-11 05:28:05"
+  },
+  {
+    "vaga_id": "4500865751",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor/ Desenvolvedora Fullstack Junior",
+    "empresa": "Capgemini",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-desenvolvedora-fullstack-junior-at-capgemini-4500865751",
+    "score": 90,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-11 05:28:06"
+  },
+  {
+    "vaga_id": "4498379145",
+    "fonte": "LinkedIn",
+    "titulo": "Academia SAP ABAP 2027.1",
+    "empresa": "Accenture Brasil",
+    "localizacao": "Recife e Região",
+    "url": "https://br.linkedin.com/jobs/view/academia-sap-abap-2027-1-at-accenture-brasil-4498379145",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-11 05:28:06"
+  },
+  {
+    "vaga_id": "4500807414",
+    "fonte": "LinkedIn",
+    "titulo": "Estágio em Cibersegurança | Recife (híbrido)",
+    "empresa": "Pitang",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-ciberseguran%C3%A7a-recife-h%C3%ADbrido-at-pitang-4500807414",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-11 05:28:07"
   }
 ]
