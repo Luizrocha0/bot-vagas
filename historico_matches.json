@@ -3736,5 +3736,16 @@
     "score": 85,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-11 05:28:07"
+  },
+  {
+    "vaga_id": "4500872388",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor/ Desenvolvedora Fullstack Junior",
+    "empresa": "Capgemini",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-desenvolvedora-fullstack-junior-at-capgemini-4500872388",
+    "score": 75,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-12 05:18:49"
   }
 ]
