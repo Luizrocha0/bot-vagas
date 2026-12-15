@@ -3758,5 +3758,38 @@
     "score": 90,
     "modalidade": "REMOTO",
     "timestamp": "2026-12-13 04:00:02"
+  },
+  {
+    "vaga_id": "4501232269",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor React Junior - Trabalho Remoto",
+    "empresa": "BairesDev",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-react-junior-trabalho-remoto-at-bairesdev-4501232269",
+    "score": 95,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-15 09:37:59"
+  },
+  {
+    "vaga_id": "4501991760",
+    "fonte": "LinkedIn",
+    "titulo": "Software Engineer, New Grad (Zara) (Remote)",
+    "empresa": "Crewlia",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/software-engineer-new-grad-zara-remote-at-crewlia-4501991760",
+    "score": 90,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-15 09:38:00"
+  },
+  {
+    "vaga_id": "indeed (agregador tech)_7002147305",
+    "fonte": "Indeed (Agregador Tech)",
+    "titulo": "Desenvolvedor(a) Full Stack – IA (Python / LangGraph)",
+    "empresa": "Coodesh",
+    "localizacao": "Remoto",
+    "url": "https://github.com/frontendbr/vagas/issues/8581",
+    "score": 75,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-15 09:38:00"
   }
 ]
