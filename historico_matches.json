@@ -3791,5 +3791,16 @@
     "score": 75,
     "modalidade": "REMOTO",
     "timestamp": "2026-12-15 09:38:00"
+  },
+  {
+    "vaga_id": "4502703805",
+    "fonte": "LinkedIn",
+    "titulo": "Engenheiro(a) de IA Generativa (Agentic AI) Júnior - Recife",
+    "empresa": "Deloitte",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/engenheiro-a-de-ia-generativa-agentic-ai-j%C3%BAnior-recife-at-deloitte-4502703805",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-16 05:39:31"
   }
 ]
