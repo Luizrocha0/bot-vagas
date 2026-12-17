@@ -3802,5 +3802,38 @@
     "score": 85,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-16 05:39:31"
+  },
+  {
+    "vaga_id": "4502314238",
+    "fonte": "LinkedIn",
+    "titulo": "Estágio - Superior em Engenharia de Software",
+    "empresa": "IEL Vagas PE",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-superior-em-engenharia-de-software-at-iel-vagas-pe-4502314238",
+    "score": 95,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-17 17:45:04"
+  },
+  {
+    "vaga_id": "4501624066",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor(a) Java",
+    "empresa": "Capgemini",
+    "localizacao": "Recife e Região",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-java-at-capgemini-4501624066",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-17 17:45:05"
+  },
+  {
+    "vaga_id": "gupy_13046844",
+    "fonte": "Gupy",
+    "titulo": "Estágio em Testes de Software",
+    "empresa": "SiDi",
+    "localizacao": "Recife, Pernambuco",
+    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTMwNDY4NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-17 17:45:06"
   }
 ]
