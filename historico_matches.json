@@ -3835,5 +3835,27 @@
     "score": 85,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-17 17:45:06"
+  },
+  {
+    "vaga_id": "4502479783",
+    "fonte": "LinkedIn",
+    "titulo": "JR Desenvolvimento Full Stack (Java e React) (Afirmativa para Pessoas com Deficiência - PCD)",
+    "empresa": "ília",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/jr-desenvolvimento-full-stack-java-e-react-afirmativa-para-pessoas-com-defici%C3%AAncia-pcd-at-%C3%ADlia-4502479783",
+    "score": 95,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-18 01:16:35"
+  },
+  {
+    "vaga_id": "4502033780",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiário(a) DevOps/MLOps de Agentes de IA (Recife- PE)",
+    "empresa": "Avantia - Tecnologia e Segurança",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-devops-mlops-de-agentes-de-ia-recife-pe-at-avantia-tecnologia-e-seguran%C3%A7a-4502033780",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-18 01:16:35"
   }
 ]
