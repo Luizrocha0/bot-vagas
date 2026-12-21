@@ -3890,5 +3890,38 @@
     "score": 40,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-20 20:30:47"
+  },
+  {
+    "vaga_id": "4504056840",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor React Junior - Trabalho Remoto",
+    "empresa": "BairesDev",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-react-junior-trabalho-remoto-at-bairesdev-4504056840",
+    "score": 90,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-21 20:53:42"
+  },
+  {
+    "vaga_id": "gupy_13054574",
+    "fonte": "Gupy",
+    "titulo": "Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "localizacao": "Remoto",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "score": 85,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-21 20:53:42"
+  },
+  {
+    "vaga_id": "4504590734",
+    "fonte": "LinkedIn",
+    "titulo": "DESENVOLVEDOR(A) BACKEND JÚNIOR",
+    "empresa": "CAST",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-backend-j%C3%BAnior-at-cast-4504590734",
+    "score": 85,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-21 20:53:43"
   }
 ]
