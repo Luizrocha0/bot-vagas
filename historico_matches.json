@@ -3923,5 +3923,27 @@
     "score": 85,
     "modalidade": "REMOTO",
     "timestamp": "2026-12-21 20:53:43"
+  },
+  {
+    "vaga_id": "gupy_13059276",
+    "fonte": "Gupy",
+    "titulo": "Desenvolvedor Fullstack - Júnior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "localizacao": "Remoto",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "score": 85,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-22 03:04:17"
+  },
+  {
+    "vaga_id": "4503140200",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiário(a) Pré Vendas - Recife/PE",
+    "empresa": "Avantia - Tecnologia e Segurança",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-pr%C3%A9-vendas-recife-pe-at-avantia-tecnologia-e-seguran%C3%A7a-4503140200",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-22 03:04:17"
   }
 ]
