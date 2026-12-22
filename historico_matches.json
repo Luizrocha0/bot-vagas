@@ -3945,5 +3945,38 @@
     "score": 85,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-22 03:04:17"
+  },
+  {
+    "vaga_id": "4499663728",
+    "fonte": "LinkedIn",
+    "titulo": "Estágio em Cibersegurança | Recife (híbrido)",
+    "empresa": "Pitang",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-ciberseguran%C3%A7a-recife-h%C3%ADbrido-at-pitang-4499663728",
+    "score": 85,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-22 18:52:01"
+  },
+  {
+    "vaga_id": "4504492359",
+    "fonte": "LinkedIn",
+    "titulo": "Estágio - Técnico em Sistema de Informação/Análise e Desenvolvimento de Sistemas",
+    "empresa": "IEL Vagas PE",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-t%C3%A9cnico-em-sistema-de-informa%C3%A7%C3%A3o-an%C3%A1lise-e-desenvolvimento-de-sistemas-at-iel-vagas-pe-4504492359",
+    "score": 75,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-22 18:52:02"
+  },
+  {
+    "vaga_id": "4503519927",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiária(o) de TI (Help Desk)",
+    "empresa": "TPF Engenharia",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1ria-o-de-ti-help-desk-at-tpf-engenharia-4503519927",
+    "score": 70,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-22 18:52:03"
   }
 ]
