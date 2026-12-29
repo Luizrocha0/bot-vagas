@@ -4055,5 +4055,49 @@
     "score": 95,
     "modalidade": "REMOTO",
     "timestamp": "2026-12-25 02:13:24"
+  },
+  {
+    "vaga_id": "4505583630",
+    "fonte": "LinkedIn",
+    "titulo": "Desenvolvedor React Junior - Trabalho Remoto",
+    "empresa": "BairesDev",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/desenvolvedor-react-junior-trabalho-remoto-at-bairesdev-4505583630",
+    "score": 95,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-29 19:42:16"
+  },
+  {
+    "vaga_id": "gupy_13085159",
+    "fonte": "Gupy",
+    "titulo": "Pessoa Estagiária de Treinamento - Recife [HÍBRIDO]",
+    "empresa": "Safetec",
+    "localizacao": "Recife, Pernambuco (Híbrido)",
+    "url": "https://safetec.gupy.io/job/eyJqb2JJZCI6MTMwODUxNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "score": 75,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-29 19:42:17"
+  },
+  {
+    "vaga_id": "4506899760",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiário(a) de Suporte Técnico de TI / Help Desk.",
+    "empresa": "Grupo Parvi",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-de-suporte-t%C3%A9cnico-de-ti-help-desk-at-grupo-parvi-4506899760",
+    "score": 70,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-29 19:42:17"
+  },
+  {
+    "vaga_id": "4506897783",
+    "fonte": "LinkedIn",
+    "titulo": "Estagiário(a) de Infraestrutura de TI",
+    "empresa": "Grupo Parvi",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-de-infraestrutura-de-ti-at-grupo-parvi-4506897783",
+    "score": 65,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-29 19:42:18"
   }
 ]
