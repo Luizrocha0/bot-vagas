@@ -4099,5 +4099,27 @@
     "score": 65,
     "modalidade": "PRESENCIAL_PE",
     "timestamp": "2026-12-29 19:42:18"
+  },
+  {
+    "vaga_id": "4507055053",
+    "fonte": "LinkedIn",
+    "titulo": "Software Engineer, New Grad (Remote)",
+    "empresa": "Crewlia",
+    "localizacao": "Brasil",
+    "url": "https://br.linkedin.com/jobs/view/software-engineer-new-grad-remote-at-crewlia-4507055053",
+    "score": 95,
+    "modalidade": "REMOTO",
+    "timestamp": "2026-12-30 02:29:43"
+  },
+  {
+    "vaga_id": "4505021709",
+    "fonte": "LinkedIn",
+    "titulo": "Estágio de Desenvolvimento de Produto | Cosméticos",
+    "empresa": "Touti Cosmetics",
+    "localizacao": "Recife, PE",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-de-desenvolvimento-de-produto-cosm%C3%A9ticos-at-touti-cosmetics-4505021709",
+    "score": 90,
+    "modalidade": "PRESENCIAL_PE",
+    "timestamp": "2026-12-30 02:29:44"
   }
 ]
